@@ -2,7 +2,7 @@ from http import HTTPStatus
 
 from fastapi.testclient import TestClient
 
-from api.app.const.statuses import Status
+from api.app.models.statuses import Status
 from api.app.routes import HEALTH_ROUTE
 
 

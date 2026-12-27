@@ -12,5 +12,7 @@ def complete(system:str ,user_input: str, schema=None):
             'schema': schema.model_json_schema(),
         },
     )
-    recipe = schema.model_validate_json(interaction.output_text)
-    print(recipe.recipe_name, recipe.ingredients)
+
+    if schema:
+        return schema.model_validate_json(interaction.output_text)
+    return interaction.output_text

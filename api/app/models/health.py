@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 
-from app.const.statuses import Status
+from api.app.models.statuses import Status
 
 
 class HealthStatusResponse(BaseModel):

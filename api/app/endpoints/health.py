@@ -2,9 +2,9 @@ from http import HTTPStatus
 
 from fastapi import APIRouter
 
-from api.app.const.statuses import Status
+from api.app.models.statuses import Status
 from api.app.routes import HEALTH_ROUTE
-from api.app.types.health import HealthStatusResponse
+from api.app.models.health import HealthStatusResponse
 
 router = APIRouter()
 
