@@ -1,0 +1,33 @@
+Title: Expert Frontend Engineer
+Company: Wiz
+Location: Tel Aviv
+Posted: 2025-11-04
+Source: Company careers page (Greenhouse)
+URL: https://www.wiz.io/careers/job/4615218006/:title?gh_jid=4615218006
+Retrieved: 2026-12-27
+
+Come join the organization that is redefining security for the AI era. As one of the fastest-growing startups ever, we enable teams to secure cloud and AI applications by connecting code, cloud, and runtime into a single shared context. Trusted by security teams all over the world, we have a proven track record of success and a culture that values world-class talent. Not to mention, we're now powered by Google, meaning we offer our customers an AI-powered platform that harnesses Google’s Threat Intelligence and Security Operations to better detect, prevent, and respond to threats across all environments, allowing for further innovation.
+Our Wizards from all over the globe work together to protect the infrastructure of our customers, including over 65% of the Fortune 100, who trust us to scan and secure over 230 billion files daily. We’re honored to be a leading player in a massive and growing market, and we continue to look for exceptional Wizards who are eager to make a significant impact on our team. At Wiz, you’ll have the freedom to think creatively, dream big, and use your full range of skills to contribute to our momentous growth. Come join our team and help us create secure cloud environments that allow even the best companies to move faster, all while having some fun!
+Minimum Qualifications
+- 5+ years of experience in frontend engineering using React with TypeScript.
+- Proven hands-on experience with end-to-end development of complex frontend software components from design to production.
+- Full professional fluency (written and verbal) in both Hebrew and English.
+Preferred Qualifications
+- Extensive experience analyzing and improving frontend performance, scalability, and stability across large-scale applications.
+- Experience designing GraphQL schemas/other APIs, and defining data contracts with backend teams.
+- Familiarity or experience with TypeScript, React, GraphQL, Apollo, and Tailwind.
+- Deep knowledge of continuous integration, testing strategies, and deployment pipelines.
+- A proactive, "can-do" attitude and an open mindset for cross-functional collaboration.
+About the Job
+We're looking for a Fontend Engineer to join our R&D team and spread the power of Wiz. Wiz is widely recognized for bringing a consumer-grade user experience to the complex world of enterprise security.
+You will be responsible for developing the Wiz Portal, the unified platform used by security, DevOps, and engineering teams worldwide.
+Your mission will be to turn massive-scale cloud data into intuitive, high-performance visualizations and actionable insights.
+Responsibilities
+- Build with a modern stack: TypeScript, React, GraphQL, Apollo, Tailwind, and more.
+- Focus on deep frontend expertise: We don't believe in generic "full-stack." You will be the frontend authority, collaborating with backend developers who own the microservices while you own the UI and the API schema definition.
+- Own the full lifecycle: Drive features from design and architecture through to development, testing, and production monitoring.
+- Solve complex UI challenges: Build interactive data visualizations and high-performance dashboards that handle large-scale datasets.
+- Drive technical excellence: Lead code reviews, mentor peers, and make architectural decisions that improve our scalability and developer velocity.
+Applicants must have the legal right to work in the country where the position is based, without the need for visa sponsorship. This role does not offer visa sponsorship.
+Wiz is an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics.
+By submitting your application, you acknowledge that Wiz will process your personal data in accordance with Wiz's Privacy Policy.

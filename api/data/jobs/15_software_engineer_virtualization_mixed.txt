@@ -1,0 +1,16 @@
+Title: Software Engineer בחברת סטארט-אפ מצליחה בתחום הוירטואליזציה.
+Company: Not disclosed (via GotFriends)
+Location: ת"א והמרכז
+Source: GotFriends (gotfriends.co.il)
+URL: https://www.gotfriends.co.il/jobslobby/software/backend-developer/155727/
+Retrieved: 2026-12-27
+
+תיאור המשרה:
+החברה מפתחת מאפס מנוע Database חדשני, מבוזר ובעל ביצועים גבוהים במיוחד, המיועד להתמודד עם כמויות מידע עצומות ודרישות מורכבות של Scale ו-Performance.
+החברה ממוקמת באזור הצפון- קו רכבת, משלבת מודל היברידי ומונה עשרות עובדים.
+מהות התפקיד: פיתוח תוכנה Hands-on עם אחריות ארכיטקטונית משמעותית, בצוות האחראי על פיתוח האקוסיסטם סביב מנוע ה-DB של החברה. התפקיד כולל תכנון ופיתוח מערכות Backend מבוזרות ומורכבות, פיתוח Drivers ו-Connectors בשפות תכנות מגוונות, מערכות ניהול ופריסה בסביבות Cloud ו On-Prem, ועבודה על אתגרי Performance, Scalability ו-Reliability. סטאק טכנולוגי- Java/Spring, Kafka, Kubernetes, Docker, AWS/GCP/Azure ו-CI/CD.
+דרישות המשרה:
+- תואר אקדמי רלוונטי
+- שנת ניסיון בפיתוח ב-Java
+- ניסיון בפיתוח מערכות Backend מורכבות, Distributed Systems או Software Infrastructure
+- הבנה עמוקה בארכיטקטורת תוכנה

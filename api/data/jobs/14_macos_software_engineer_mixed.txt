@@ -1,0 +1,15 @@
+Title: macOS Software Engineer בחברת סטארט-אפ בתחום ה-Cyber
+Company: Not disclosed (via GotFriends)
+Location: ת"א והמרכז
+Source: GotFriends (gotfriends.co.il)
+URL: https://www.gotfriends.co.il/jobslobby/software/cplusplus-programmer/155714/
+Retrieved: 2026-12-27
+
+תיאור המשרה:
+החברה פיתחה טכנולוגיה המאפשרת לארגוני Enterprise לאמץ פתרונות AI בצורה מאובטחת, תוך התמודדות עם האתגרים סביב LLMs, AI Agents ותשתיות AI.
+החברה ממוקמת בתל אביב- קו רכבת, משלבת מודל עבודה היברידי ומונה מאות עובדים.
+מהות התפקיד: כפיפות לראש צוות, הצטרפות לצוות קיים, אחריות מקצה לקצה על אפליקציית ה-Client של החברה המשמשת מאות אלפי משתמשים. אחריות על תכנון ופיתוח פיצ'רים חדשים ב-C++/C מעל MAC, עבודה עם טכנולוגיות הליבה של Apple ו-SwiftUI, טיפול ב-Multithreading, וליווי מלא של מחזור חיי המוצר משלב ה-Design והפיתוח ועד CI/CD, Release ותמיכה ב-Production. מחקר של טכנולוגיות חדשות באקוסיסטם של Apple ועבודה משותפת עם QA, Automation, Product ו-DevOps.
+דרישות המשרה:
+- 5 שנות ניסיון בפיתוח ב-++C/C
+- ניסיון בפיתוח עם MAC
+- תואר טכנולוגי/יוצאי יחידות טכנולוגיות

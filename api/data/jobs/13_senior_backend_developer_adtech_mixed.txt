@@ -1,0 +1,16 @@
+Title: Senior Backend Developer בחברת סטארט-אפ בתחום ה-Ad-Tech
+Company: Not disclosed (via GotFriends)
+Location: ת"א והמרכז
+Source: GotFriends (gotfriends.co.il)
+URL: https://www.gotfriends.co.il/jobslobby/software/backend-developer/155724/
+Retrieved: 2026-12-27
+
+תיאור המשרה:
+החברה מפתחת פלטפורמה מבוססת Machine Learning הפועלת בצורה אוטונומית במגוון בורסות פרסום גלובליות בזמן אמת בעולם ה-RTB.
+החברה ממוקמת בתל אביב- קו רכבת+ רכבת קלה, משלבת מודל עבודה היברידי ומונה עשרות עובדים.
+מהות התפקיד: פיתוח Backend למוצר דפדפן מבוסס AI. פיתוח שירותי ליבה ו-APIs, תכנון ארכיטקטורה, עבודה עם מערכות High-Scale ו-Ownership מקצה לקצה. תפקיד Senior Hands-on ללא ניהול, בעיקר ב-Python, עם דגש על מצוינות הנדסית ופיתוח מוצר. סטאק טכנולוגי: Python, GCP, Kubernetes, PostgreSQL, APIs, Cursor, Claude Code, LLMs/AI Agents.
+דרישות המשרה:
+- 6 שנות ניסיון בפיתוח Backend
+- ניסיון בפיתוח ב-Python/Go/NodeJS
+- ניסיון בפיתוח מערכות Production מורכבות עם תעבורה גבוהה (High Scale)
+- ניסיון בעבודה עם Cloud

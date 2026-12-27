@@ -1,0 +1,31 @@
+Title: DevOps Engineer
+Company: MIA Analytics
+Location: הרצליה פיתוח
+Posted: 2026-12-10
+Source: Drushim (drushim.co.il)
+URL: https://www.drushim.co.il/job/39359738/f971783c/
+Retrieved: 2026-12-27
+
+3-4 שנים | משרה מלאה
+
+תיאור משרה
+מה כולל התפקיד?
+תכנון ופריסה תשתיות בסביבות Dev/Test/Production מורכבות ורגישות.
+חיבור של הפלטפורמה למערכות הארגוניות: Authentication/Authorization/Security
+התקנה, הטמעה ותחזוקה של פלטפורמות SAS על גבי Kubernetes, בענן ובסביבות On-Prem.
+עבודה ישירות מול צוותי ה-IT של הלקוחות, ומול צוותי התמיכה והפיתוח הבינלאומיים של SAS.
+כתיבת אוטומציות תהליכי CI/CD.
+דרישות התפקיד
+לפחות 3 שנות ניסיון כמהנדס/ת DevOps, תשתיות או System Engineer.
+לפחות שנתיים של ניסיון מעשי ב-Kubernetes בסביבת
+ניסיון ב: Production: kubectl, Kustomize, Helm, Namespaces, StorageClasses, Ingress ו-RBAC.
+ניסיון בענן ציבורי אחד לפחות (Azure / AWS / GCP) או ב-OpenShift.
+שליטה גבוהה ב-Linux (RHEL / Ubuntu) וכתיבת סקריפטים ב-Bash ו/או Python.
+היכרות עם Docker ו-Container Registries.
+ניסיון ב-Git ובכלי CI/CD כמו GitLab CI, Jenkins, Azure DevOps או GitHub Actions.
+ניהול PostgreSQL: גיבוי, שחזור ושדרוג.
+הבנה ברשתות ואבטחה: DNS, Load Balancers, TLS ותעודות, Firewalls ו-Proxy.
+ניסיון בחיבור למערכות זיהוי ארגוניות (LDAP / Active Directory).
+אנגלית טכנית ברמה גבוהה.
+עברית ברמת שפת אם.
+* משרה זו פונה לנשים וגברים כאחד.

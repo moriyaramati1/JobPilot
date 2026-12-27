@@ -1,0 +1,39 @@
+Title: Junior Software Engineer-Student/ Recent Graduate
+Company: אדמטק
+Location: חיפה
+Posted: 2026-12-01
+Source: Drushim (drushim.co.il)
+URL: https://www.drushim.co.il/job/39258354/c005bf52/
+Retrieved: 2026-12-27
+
+ללא נסיון | משרה מלאה
+
+תיאור משרה
+At Admetec, we develop medical technologies that improve the daily work of healthcare professionals around the world. Our small development team owns the whole product: the device, the desktop and web applications, and the cloud services that connect them.
+We're looking for a smart, curious student or recent graduate who learns fast and wants to grow into a well-rounded engineer. You don't need to know our tech stack on day one. You do need strong fundamentals, a drive to understand how things work, and the ability to pick up new tools quickly.
+This is a full-time position, suitable for final-year students or recent graduates.
+What You'll Do
+•	Build features across the whole product: web frontend, desktop application, device software, backend and cloud services.
+•	Take features from requirements to production, with guidance at first and more independence over time.
+•	Learn new languages, frameworks and domains as the work needs them (for example video, embedded Linux, cloud infrastructure).
+•	Investigate and fix real-world issues, from a UI bug to a problem on a physical device.
+•	Write tests and take part in code reviews.
+•	Use modern development tools, including AI-assisted coding, as part of your daily work.
+•	Work closely with developers, product and QA in a small team where your work has a direct impact.
+דרישות התפקיד
+Requirements
+•	Final-year student or recent graduate with a B.Sc. in Computer Science, Software Engineering, Electrical/Computer Engineering, or a related field.
+•	Strong programming fundamentals in at least one language (e.g. C#, Java, C++, Python, TypeScript).
+•	Solid understanding of core CS concepts: data structures, algorithms, OOP, concurrency basics.
+•	A track record of learning on your own: projects you built, a new technology you picked up, a hard problem you solved.
+•	Strong problem-solving and debugging skills, and you don't give up easily.
+•	Ability to work independently and to ask for help when you need it.
+•	Good English communication skills (written and spoken).
+Advantages
+•	Excellent academic record.
+•	Personal, academic, open-source, or military-service projects you can show us.
+•	Experience with any of: C#/.NET, TypeScript/Vue.js, Python, Linux.
+•	Exposure to embedded systems, hardware, or video/image processing.
+•	Familiarity with cloud platforms (Azure or AWS), Git, and CI/CD.
+•	Experience using AI coding tools effectively.
+* משרה זו פונה לנשים וגברים כאחד.

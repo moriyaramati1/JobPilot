@@ -1,0 +1,55 @@
+Title: Software Engineer
+Company: Riskified
+Location: Tel Aviv
+Posted: 2026-09-15
+Source: Company careers page (Greenhouse)
+URL: https://www.riskified.com/careers/job-description/?gh_jid=8785367002
+Retrieved: 2026-12-27
+
+About Us
+Riskified empowers businesses to unleash ecommerce growth by taking risk off the table. Many of the world’s biggest brands and publicly traded companies selling online rely on Riskified for guaranteed protection against chargebacks, to fight fraud and policy abuse at scale, and to improve customer retention. Developed and managed by the largest team of ecommerce risk analysts, data scientists and researchers, Riskified’s AI-powered fraud and risk intelligence platform analyzes the individual behind each interaction to provide real-time decisions and robust identity-based insights.
+Riskified is proud to work with incredible companies in virtually all industries including Booking.com, Acer, Gucci, Lorna Jane, GoPro, and many more.
+We thrive in a collaborative work setting, alongside great people, to build and enhance products that matter. Abundant opportunities to create and contribute provide us with a sense of purpose that extends beyond ourselves, leaving a lasting impact. These sentiments capture why we choose Riskified every day.
+About the Role
+Reflow sits at the core of Adaptive Checkout, Riskified’s premier product suite for optimizing the e-commerce checkout flow at the payments level. We connect services and data from teams across Riskified to help merchants increase conversion, reduce false declines and raise authorization rates, adding friction for shoppers only when it’s needed.
+We own a broad set of microservices, along with several web pages, and many other teams build on the APIs and events we provide. As a software engineer on the team, you’ll design, build and run these mission-critical services in the payment fraud domain, owning features from design through production alongside experienced engineers.
+We’re looking for an engineer who cares about clean design, performance and reliability, wants to understand the business behind the code, and is keen to use AI tools both in the product and in daily development.
+Our Tech Stack: Scala, Node.js, TypeScript, Kafka, Avro, gRPC, CockroachDB, Aerospike, Kubernetes, AWS, Claude Code.
+What You'll Be Doing
+- Design, develop and maintain reliable, scalable, high-performance services for Adaptive Checkout.
+- Own features end to end, from technical design through deployment and monitoring.
+- Work closely with other teams to design clear, reliable interfaces between our services and theirs, using gRPC APIs and Kafka events.
+- Step into our Frontend when our web pages need it.
+- Ship code to production frequently through our advanced CI/CD pipelines.
+- Keep your services running smoothly in production by monitoring their health and resolving issues.
+- Work with product managers, researchers and analysts to turn real merchant problems into working solutions.
+- Take an active part in planning the team’s roadmap, and contribute to design discussions and code reviews.
+- Use AI tools throughout the development lifecycle, and share what works with the team.
+- Qualifications
+- 3+ years of hands-on server-side development experience.
+- Proficiency in at least one modern backend language, such as Scala, Node.js, Ruby, Java or Kotlin, and willingness to work across our stack.
+- Experience building and running microservices or distributed systems in production.
+- Experience designing APIs or event-driven integrations between services.
+- Experience with CI/CD tools and a cloud environment such as AWS.
+- Practical experience using AI tools in your development work, and curiosity about new ones.
+- An independent self-learner and strong team player who communicates clearly across teams, with technical and non-technical colleagues.
+- B.Sc. in Computer Science, or equivalent education, military training or experience.
+Life at Riskified
+We are a fast-growing and dynamic tech company with 750+ team members globally. We value collaboration and innovative thinking. We’re looking for bright, driven, and passionate people to grow with us.
+Our Tel-Aviv team is currently working in a hybrid of remote and in-office work. We have recently moved to our new space in Tel Aviv - check it out here!
+Some of our Tel Aviv Benefits & Perks:
+- Equity for all employees, Keren Hishtalmut, pension
+- Private medical insurance, extra time off for parents and caregivers
+- Commuter and parking benefits
+- Team events, fully-stocked kitchen,lunch stipend, happy hours, yoga, pilates, functional training, basketball, soccer
+- Wide-ranging opportunities to volunteer and make an impact
+- Commitment to your professional development with global onboarding, skills-based courses, lunch & learns
+- Awesome Riskified gifts and swag!
+In the News
+Geektime: Riskified Goes Public
+Walla!: Happy Hour at the Riskified Offices
+Geektime Insider: A look at Riskified Tel Aviv
+Globes: Riskified to contribute the highest amount up to date to Tmura
+Globes: Riskified is among Israel’s fastest growing companies
+TechCrunch: Riskified Prevents Fraud on Your Favorite E-commerce Site
+Riskified is deeply committed to the principle of equal opportunity for all individuals. We do not discriminate based on race, color, religion, sex, sexual orientation, national origin, age, disability, veteran status, or any other status protected by law.
