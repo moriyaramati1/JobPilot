@@ -2,8 +2,8 @@ from http import HTTPStatus
 
 from fastapi.testclient import TestClient
 
-from app.const.statuses import Status
-from app.routes import HEALTH_ROUTE
+from api.app.const.statuses import Status
+from api.app.routes import HEALTH_ROUTE
 
 
 def test_get_health_returns_ok(client: TestClient) -> None:

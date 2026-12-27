@@ -5,5 +5,5 @@ export interface HealthStatusResponse {
 }
 
 export type HealthCheckResult =
-  | { isHealthy: true; status: Status }
+  | { isHealthy: true; status: Status.SUCCESS }
   | { isHealthy: false; error: string };

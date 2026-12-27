@@ -2,8 +2,8 @@ from http import HTTPStatus
 
 from fastapi.testclient import TestClient
 
-from app.const.cors import ALLOWED_ORIGINS
-from app.routes import HEALTH_ROUTE
+from api.app.const.cors import ALLOWED_ORIGINS
+from api.app.routes import HEALTH_ROUTE
 
 ALLOW_ORIGIN_HEADER = "access-control-allow-origin"
 ALLOWED_ORIGIN = ALLOWED_ORIGINS[0]

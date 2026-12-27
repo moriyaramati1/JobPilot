@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 
-from app.cors import register_cors
-from app.endpoints.health import router as health_router
+from api.app.cors import register_cors
+from api.app.endpoints.health import router as health_router
 
 
 def register_routers(app: FastAPI) -> None:
